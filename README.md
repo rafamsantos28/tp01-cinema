@@ -73,4 +73,4 @@ Precisa de PHP 8.4, Composer e MySQL (por exemplo o do XAMPP).
 
 ## Declaração de uso de IA
 
-Usei uma ferramenta de IA generativa (Claude, da Anthropic) para me ajudar neste trabalho de forma racional, sem nunca lhe pedir para gerar partes inteiras. Revi o código, testei o projecto no meu computador e sou responsável pelo que é entregue.
+Usei uma ferramenta de IA generativa (Claude, da Anthropic) para me ajudar em partes deste projeto, de forma racional sem nunca lhe pedir partes inteiras. Revi o código, testei o projecto no meu computador e sou responsável pelo que é entregue.
