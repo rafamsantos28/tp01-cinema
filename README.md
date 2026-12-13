@@ -3,7 +3,7 @@
 Site público do catálogo de filmes da Razonne+ (a minha plataforma de streaming), feito em Laravel para o Trabalho Prático 01. Os filmes, cartazes e fundos vêm do catálogo da Razonne+; os realizadores foram acrescentados para a relação 1:N.
 
 - **Tema:** 9 · Cinema
-- **Aluno:** Rafael Santos · n.º XXXXX
+- **Aluno:** Rafael Santos · n.º a22507996
 - **Curso:** CTeSP em Desenvolvimento Web e Dispositivos Móveis (DWDM), ISLA Gaia · 2026-2027
 
 ## O que tem
